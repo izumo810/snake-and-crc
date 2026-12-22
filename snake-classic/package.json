@@ -1,0 +1,7 @@
+﻿{
+  "name": "snake-classic",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}

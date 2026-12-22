@@ -1,0 +1,45 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Snake</h1>
+
+    <section class="hud" aria-label="Game status">
+      <p>Score: <span id="score">0</span></p>
+      <p id="status">Running</p>
+    </section>
+
+    <section
+      id="board"
+      class="board"
+      aria-label="Snake game board"
+      role="grid"
+      aria-live="polite"
+    ></section>
+
+    <section class="controls" aria-label="Game controls">
+      <button id="up" type="button">Up</button>
+      <div class="row">
+        <button id="left" type="button">Left</button>
+        <button id="down" type="button">Down</button>
+        <button id="right" type="button">Right</button>
+      </div>
+      <div class="row">
+        <button id="pause" type="button">Pause</button>
+        <button id="restart" type="button">Restart</button>
+      </div>
+    </section>
+
+    <p class="help">Keyboard: Arrow Keys / WASD to move, Space to pause, R to restart.</p>
+  </main>
+
+  <script src="./src/snake-core.js"></script>
+  <script src="./src/game.js"></script>
+</body>
+</html>
